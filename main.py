@@ -12,3 +12,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Why this line:
+# Dad-text comedy lives in the punctuation: full stops where question marks belong, a relayed message from Mum, and the sign-off 'Dad' on a text
+# The last line turns a grocery check-in into a man losing a fight with his own phone.
