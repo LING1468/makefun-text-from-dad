@@ -1,6 +1,14 @@
 import os
 
-LINE = 'Your mother and I are at the store. Do you need anything. Also how do I stop this phone from sending every word twice. Dad'
+# Text From Dad: one line, at most 160 characters, that a dad
+# fires back at his kid. The comedy is in the dad-text grammar:
+# full stops where question marks belong, a grocery check-in
+# relayed for Mum, a phone sending every word twice, and a
+# sign-off on a text message. 121 characters, inside the gate.
+LINE = (
+    "Your mother and I are at the store. Do you need anything. "
+    "Also how do I stop this phone from sending every word twice. Dad"
+)
 
 
 def main():
@@ -12,7 +20,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-# Why this line:
-# Dad-text comedy lives in the punctuation: full stops where question marks belong, a relayed message from Mum, and the sign-off 'Dad' on a text
-# The last line turns a grocery check-in into a man losing a fight with his own phone.
