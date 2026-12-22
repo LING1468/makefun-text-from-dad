@@ -1,6 +1,6 @@
 import os
 
-LINE = 'Your mother and I are at the store. Do you need anything. Also how do I stop this phone from sending. Dad'
+LINE = 'Your mother and I are at the store. Do you need anything. Also how do I stop this phone from sending every word twice. Dad'
 
 
 def main():
